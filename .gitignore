@@ -1,0 +1,60 @@
+
+# Private project components
+private/
+internal/
+integration/
+backend/
+ios/
+deployment/
+
+# Datasets
+data/
+datasets/
+*.csv
+*.xlsx
+*.parquet
+
+# Research notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Model artifacts
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.h5
+*.npy
+*.npz
+
+# Configuration and credentials
+.env
+.env.*
+*.json
+*.pem
+*.key
+*.p12
+*.mobileprovision
+credentials/
+secrets/
+serviceAccountKey.json
+GoogleService-Info.plist
+
+# Research outputs
+exports/
+checkpoints/
+logs/
+outputs/
+
+# Python environment
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Development environment
+.vscode/
+.idea/
+.DS_Store
